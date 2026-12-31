@@ -15,7 +15,7 @@ export default function Bouquet({gift,selected,onDown,onMove}:{gift:Gift;selecte
    <motion.g initial={{scale:0}} animate={{scale:1}} transition={{delay:n*.08}}>
     {selected===i.id&&<circle r="38" fill="none" stroke="#D9829B" strokeDasharray="4"/>}<Flower type={i.type} color={i.color}/></motion.g></g>)}
   <path d="M70 200L150 325L230 200L180 235L150 220L120 235Z" fill={WRAPS[gift.wrap]} stroke="#E9A9BB" pointerEvents="none"/>
-  <motion.path initial={{pathLength:0}} animate={{pathLength:1}} transition={{duration:1.2}} d="M150 275C100 245 100 305 150 275C200 245 200 305 150 275l-20 45M150 275l20 45" stroke={gift.ribbon} strokeWidth="7" fill="none" pointerEvents="none"/>
+  <path d="M150 275C100 245 100 305 150 275C200 245 200 305 150 275l-20 45M150 275l20 45" stroke={gift.ribbon} strokeWidth="7" fill="none" pointerEvents="none"/>
  </svg>;
 }
 export function Card({gift}:{gift:Gift}){
