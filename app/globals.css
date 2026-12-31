@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat&family=Dancing+Script&family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap");
+@import "tailwindcss";
+body{background:#FFF5F7;color:#49343D;font-family:Poppins,sans-serif}
+h1,h2{font-family:"Playfair Display",serif}
+@layer components{.btn{@apply rounded-full bg-white border border-[#E9A9BB] px-4 py-2 shadow-sm transition hover:scale-105 disabled:opacity-40}.main{@apply bg-[#D9829B] text-white}.field{@apply w-full rounded-2xl border border-[#E9A9BB] bg-white p-3 text-[#49343D]}}
+.petal{position:fixed;top:-20px;width:14px;height:18px;background:#E9A9BB;border-radius:100% 0;animation:fall 9s linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(500deg)}}
+@media(prefers-reduced-motion:reduce){.petal{display:none}}
